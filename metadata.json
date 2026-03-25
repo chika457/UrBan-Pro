@@ -1,0 +1,5 @@
+{
+  "name": "DriveTrack Pro - Панель инструктора",
+  "description": "Система мониторинга вождения в реальном времени для автомобилей с МКПП через ESP32 и BLE.",
+  "requestFramePermissions": []
+}
